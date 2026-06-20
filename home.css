@@ -1,0 +1,302 @@
+body{
+    background: linear-gradient(70deg , rgb(235, 154, 154), rgb(183, 183, 247), rgb(238, 137, 229));
+}
+.navbar{
+    
+    background: linear-gradient(
+        90deg,
+        
+        #02152b 0%,
+        #042447 100%
+    ) !important;
+    
+}
+
+/* hero section  */
+.card-img-overlay{
+
+    width: 700px;
+    height: 200px;
+    color: #ccd4cd;
+    border-radius: 10px;
+    display: flex;
+    background: linear-gradient(90deg, transparent, #02152b, transparent);
+    flex-direction: column;
+    /* justify-content: ; */
+    margin-top: 110px;
+    
+}
+.text-bg-dark img{
+height: 450px;
+}
+.card-img-overlay p{
+    font-size: 18px;
+    
+    
+}
+
+/* category section */
+.category-card{
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+.category-card:hover{
+    transform:translateY(-8px);
+}
+#category{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.link-fiction{
+    color:#3B82F6;
+    text-decoration:none;
+    font-weight:600;
+}
+.link-programming{
+    color:#22C55E;
+    text-decoration:none;
+    font-weight:600;
+}
+.link-history{
+    color:#3B82F6;
+    text-decoration:none;
+    font-weight:600;
+}
+.link-selfhelp{
+    color:#22C55E;
+    text-decoration:none;
+    font-weight:600;
+}
+.Icon-circle{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+}
+
+
+/* Fiction */
+.fiction{
+    background:#e8f1ff;
+    color:#3b82f6;
+}
+
+/* Programming */
+.programming{
+    background:#eaf8ec;
+    color:#22c55e;
+}
+
+/* History */
+.history{
+    background:#fff1e8;
+    color:#f97316;
+}
+
+/* Self Help */
+.selfhelp{
+    background:#f3e8ff;
+    color:#8b5cf6;
+}
+.more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+    
+    
+}
+.more a{
+    text-decoration: none;
+}
+
+        /* .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+            border-color: #1e3a8a;
+        } */
+        /* .row{
+            display: flex;
+            flex-direction: row;
+        } */
+        .container{
+            display: flex;
+            flex-direction: row;
+            margin-top: 50px;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+
+        }
+        /* features and bestseller */
+        
+        /* .row{
+            display: flex;
+            flex-direction: row;
+        } */
+       .row{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 20px;
+        padding-bottom: 10px;
+       }
+       .Card{
+         transition: all 0.3s ease;
+            
+       }
+       .Card:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+            border-color: #1e3a8a;
+       }
+       .Card img{
+        cursor: pointer;
+       }
+       /* why choose bookshub */
+       .wide{
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+
+       }
+       .icon-circle{
+    width: 88px;
+    height: 85px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    background-color: rgb(139, 137, 247);
+}
+
+.icon-circle i{
+    font-size:30px;
+    color:#fff;
+
+}
+.choose{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.features{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 45px;
+}
+#why{
+    padding-bottom: 20px;
+    padding-top: 5px;
+    border-radius: 10px;
+}
+.choose-head{
+    line-height: 3px;
+}
+/* footer section */
+.footer{
+    background: #02152b;
+    color: #fff;
+    padding: 60px 0 0;
+}
+
+.footer-logo{
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-logo span{
+    color: #ffb400;
+}
+
+.footer p{
+    color: #d8d8d8;
+    line-height: 1.8;
+}
+
+.footer h5{
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer-links{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li{
+    margin-bottom: 10px;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: #d8d8d8;
+    transition: .3s;
+}
+
+.footer-links a:hover{
+    color: #ffb400;
+    padding-left: 5px;
+}
+
+.social-icons{
+    margin-top: 20px;
+}
+
+.social-icons a{
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border-radius: 50%;
+    margin-right: 8px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.social-icons a:hover{
+    background: #ffb400;
+    color: #000;
+}
+
+.newsletter-form{
+    display: flex;
+}
+
+.newsletter-form input{
+    border-radius: 6px 0 0 6px;
+    border: none;
+}
+
+.newsletter-form button{
+    border-radius: 0 6px 6px 0;
+    font-weight: 600;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+}
